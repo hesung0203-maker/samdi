@@ -20,7 +20,7 @@ public class ForgeService {
         }
 
         if (request.attackPower() <= 0) {
-            throw new IllegalArgumentException("공격력은 1 이상이어야 합니다.");
+            throw new IllegalArgumentException("공격력은 1 이상이어야sa 합니다.");
         }
 
         if (request.durability() <= 0) {
